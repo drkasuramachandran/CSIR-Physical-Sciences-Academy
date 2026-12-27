@@ -1,0 +1,146 @@
+[
+  {
+    "id": "mm-001",
+    "unit": "mathematical-methods",
+    "level": "Foundation",
+    "type": "single_choice",
+    "question": "A physical quantity has dimensions [M L² T⁻²]. Which quantity has these dimensions?",
+    "options": [
+      "Force",
+      "Energy",
+      "Power",
+      "Pressure"
+    ],
+    "answer": "Energy",
+    "explanation": "Energy has dimensions mass × length² / time². Force is [M L T⁻²], power is [M L² T⁻³], and pressure is [M L⁻¹ T⁻²].",
+    "topic": "Dimensional analysis"
+  },
+  {
+    "id": "cm-001",
+    "unit": "classical-mechanics",
+    "level": "Foundation",
+    "type": "single_choice",
+    "question": "For a one-dimensional conservative force, the force is related to potential energy by:",
+    "options": [
+      "F = dU/dx",
+      "F = −dU/dx",
+      "F = Ux",
+      "F = −U/x"
+    ],
+    "answer": "F = −dU/dx",
+    "explanation": "The force points in the direction of decreasing potential energy; in one dimension F(x) = −dU/dx.",
+    "topic": "Conservative forces"
+  },
+  {
+    "id": "em-001",
+    "unit": "electromagnetic-theory",
+    "level": "Foundation",
+    "type": "single_choice",
+    "question": "In electrostatics, the curl of the electric field is:",
+    "options": [
+      "Zero",
+      "One",
+      "Always infinite",
+      "Equal to charge density"
+    ],
+    "answer": "Zero",
+    "explanation": "For a static electric field, Faraday's law gives ∇×E = 0.",
+    "topic": "Electrostatics"
+  },
+  {
+    "id": "qm-001",
+    "unit": "quantum-mechanics",
+    "level": "Intermediate",
+    "type": "single_choice",
+    "question": "The probability density associated with a wavefunction ψ is:",
+    "options": [
+      "ψ",
+      "ψ²",
+      "|ψ|²",
+      "∇ψ"
+    ],
+    "answer": "|ψ|²",
+    "explanation": "The Born interpretation gives probability density ψ*(r,t)ψ(r,t) = |ψ(r,t)|².",
+    "topic": "Wavefunction"
+  },
+  {
+    "id": "ts-001",
+    "unit": "thermodynamic-statistical-physics",
+    "level": "Foundation",
+    "type": "single_choice",
+    "question": "For a canonical ensemble, the partition function is conventionally written as:",
+    "options": [
+      "Z = Σ exp(−βEᵢ)",
+      "Z = Σ Eᵢ",
+      "Z = βΣEᵢ",
+      "Z = ln(E)"
+    ],
+    "answer": "Z = Σ exp(−βEᵢ)",
+    "explanation": "For discrete energy levels, Z = Σᵢ exp(−βEᵢ), where β = 1/(kBT).",
+    "topic": "Canonical ensemble"
+  },
+  {
+    "id": "ee-001",
+    "unit": "electronics-experimental-methods",
+    "level": "Foundation",
+    "type": "single_choice",
+    "question": "An ideal operational amplifier has what input impedance?",
+    "options": [
+      "Zero",
+      "Infinite",
+      "Equal to its output impedance",
+      "One ohm"
+    ],
+    "answer": "Infinite",
+    "explanation": "The ideal op-amp model assumes infinite input impedance, zero output impedance and infinite open-loop gain.",
+    "topic": "Operational amplifiers"
+  },
+  {
+    "id": "am-001",
+    "unit": "atomic-molecular-physics",
+    "level": "Intermediate",
+    "type": "single_choice",
+    "question": "The Franck-Condon principle is primarily associated with transitions involving:",
+    "options": [
+      "Nuclear spin only",
+      "Electronic transitions and vibrational overlap",
+      "Free-electron conduction",
+      "Nuclear fission"
+    ],
+    "answer": "Electronic transitions and vibrational overlap",
+    "explanation": "Electronic transitions are much faster than nuclear motion; relative vibrational transition intensities are governed by vibrational wavefunction overlap.",
+    "topic": "Molecular spectra"
+  },
+  {
+    "id": "solid-001",
+    "unit": "condensed-matter-physics",
+    "level": "Intermediate",
+    "type": "single_choice",
+    "question": "The reciprocal lattice of a simple cubic lattice is also:",
+    "options": [
+      "Simple cubic",
+      "Face-centred cubic",
+      "Body-centred cubic",
+      "Hexagonal"
+    ],
+    "answer": "Simple cubic",
+    "explanation": "The reciprocal lattice of a simple cubic Bravais lattice is simple cubic, with reciprocal lattice constant 2π/a.",
+    "topic": "Reciprocal lattice"
+  },
+  {
+    "id": "nuc-001",
+    "unit": "nuclear-particle-physics",
+    "level": "Intermediate",
+    "type": "single_choice",
+    "question": "The mass defect of a bound nucleus is related to its binding energy through:",
+    "options": [
+      "E = Δm/c²",
+      "E = Δmc²",
+      "E = Δm²c²",
+      "E = Δm/c"
+    ],
+    "answer": "E = Δmc²",
+    "explanation": "The binding energy is the mass defect multiplied by c², according to mass-energy equivalence.",
+    "topic": "Nuclear binding energy"
+  }
+]

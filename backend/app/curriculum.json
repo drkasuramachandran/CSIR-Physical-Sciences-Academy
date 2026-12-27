@@ -1,0 +1,241 @@
+[
+  {
+    "id": "mathematical-methods",
+    "name": "Mathematical Methods of Physics",
+    "part_a": [
+      "Dimensional analysis",
+      "Vector algebra and vector calculus",
+      "Linear algebra and matrices",
+      "Cayley-Hamilton theorem",
+      "Eigenvalues and eigenvectors",
+      "Linear ordinary differential equations of first and second order",
+      "Hermite, Bessel, Laguerre and Legendre functions",
+      "Fourier series, Fourier transforms and Laplace transforms",
+      "Complex analysis: analytic functions, Taylor and Laurent series, poles and residues",
+      "Elementary probability theory, random variables, binomial, Poisson and normal distributions",
+      "Central limit theorem"
+    ],
+    "part_b": [
+      "Green's functions",
+      "Partial differential equations: Laplace, wave and heat equations in two and three dimensions",
+      "Computational techniques: roots, interpolation, extrapolation, trapezoidal and Simpson integration",
+      "Runge-Kutta solution of first-order differential equations",
+      "Finite difference methods",
+      "Tensors",
+      "Introductory group theory: SU(2), O(3)"
+    ]
+  },
+  {
+    "id": "classical-mechanics",
+    "name": "Classical Mechanics",
+    "part_a": [
+      "Newton's laws",
+      "Dynamical systems, phase-space dynamics and stability analysis",
+      "Central-force motions",
+      "Two-body collisions and scattering in laboratory and centre-of-mass frames",
+      "Rigid-body dynamics and moment-of-inertia tensor",
+      "Non-inertial frames and pseudoforces",
+      "Variational principle and generalized coordinates",
+      "Lagrangian and Hamiltonian formalisms and equations of motion",
+      "Conservation laws and cyclic coordinates",
+      "Periodic motion, small oscillations and normal modes",
+      "Special relativity: Lorentz transformations, relativistic kinematics and mass-energy equivalence"
+    ],
+    "part_b": [
+      "Dynamical systems, phase-space dynamics and stability analysis",
+      "Poisson brackets and canonical transformations",
+      "Symmetry, invariance and Noether's theorem",
+      "Hamilton-Jacobi theory"
+    ]
+  },
+  {
+    "id": "electromagnetic-theory",
+    "name": "Electromagnetic Theory",
+    "part_a": [
+      "Electrostatics: Gauss's law and applications",
+      "Laplace and Poisson equations and boundary-value problems",
+      "Magnetostatics: Biot-Savart law and Ampere's theorem",
+      "Electromagnetic induction",
+      "Maxwell's equations in free space and linear isotropic media",
+      "Boundary conditions at interfaces",
+      "Scalar and vector potentials and gauge invariance",
+      "Electromagnetic waves in free space",
+      "Dielectrics and conductors",
+      "Reflection, refraction, polarization and Fresnel's law",
+      "Interference, coherence and diffraction",
+      "Charged-particle dynamics in static and uniform electromagnetic fields"
+    ],
+    "part_b": [
+      "Dispersion relations in plasma",
+      "Lorentz invariance of Maxwell's equations",
+      "Transmission lines and waveguides",
+      "Radiation from moving charges and dipoles and retarded potentials"
+    ]
+  },
+  {
+    "id": "quantum-mechanics",
+    "name": "Quantum Mechanics",
+    "part_a": [
+      "Wave-particle duality",
+      "Time-dependent and time-independent Schrödinger equations",
+      "Eigenvalue problems: particle in a box and harmonic oscillator",
+      "Tunnelling through a barrier",
+      "Coordinate and momentum representations",
+      "Commutators and Heisenberg uncertainty principle",
+      "Dirac notation for state vectors",
+      "Central potentials and orbital angular momentum",
+      "Angular-momentum algebra, spin and addition of angular momenta",
+      "Hydrogen atom",
+      "Stern-Gerlach experiment",
+      "Time-independent perturbation theory and applications",
+      "Variational method",
+      "Time-dependent perturbation theory and Fermi's golden rule",
+      "Selection rules",
+      "Identical particles, Pauli exclusion principle and spin-statistics connection"
+    ],
+    "part_b": [
+      "Spin-orbit coupling and fine structure",
+      "WKB approximation",
+      "Scattering theory: phase shifts, partial waves and Born approximation",
+      "Relativistic quantum mechanics: Klein-Gordon and Dirac equations",
+      "Semi-classical theory of radiation"
+    ]
+  },
+  {
+    "id": "thermodynamic-statistical-physics",
+    "name": "Thermodynamic and Statistical Physics",
+    "part_a": [
+      "Laws of thermodynamics and consequences",
+      "Thermodynamic potentials and Maxwell relations",
+      "Chemical potential and phase equilibria",
+      "Phase space, microstates and macrostates",
+      "Microcanonical, canonical and grand-canonical ensembles",
+      "Partition functions",
+      "Free energy and thermodynamic quantities",
+      "Classical and quantum statistics",
+      "Ideal Bose and Fermi gases",
+      "Principle of detailed balance",
+      "Blackbody radiation and Planck distribution law"
+    ],
+    "part_b": [
+      "First- and second-order phase transitions",
+      "Diamagnetism, paramagnetism and ferromagnetism",
+      "Ising model",
+      "Bose-Einstein condensation",
+      "Diffusion equation",
+      "Random walk and Brownian motion",
+      "Introduction to nonequilibrium processes"
+    ]
+  },
+  {
+    "id": "electronics-experimental-methods",
+    "name": "Electronics and Experimental Methods",
+    "part_a": [
+      "Semiconductor devices: diodes, junctions, transistors and field-effect devices",
+      "Homo- and hetero-junction devices, structures and characteristics",
+      "Frequency dependence and applications of semiconductor devices",
+      "Optoelectronic devices: solar cells, photodetectors and LEDs",
+      "Operational amplifiers and applications",
+      "Digital techniques: registers, counters, comparators and related circuits",
+      "A/D and D/A converters",
+      "Microprocessor and microcontroller basics",
+      "Data interpretation and analysis",
+      "Precision, accuracy and error analysis",
+      "Propagation of errors",
+      "Least-squares fitting"
+    ],
+    "part_b": [
+      "Linear and nonlinear curve fitting",
+      "Chi-square test",
+      "Transducers: temperature, pressure/vacuum, magnetic fields, vibration, optical and particle detectors",
+      "Measurement and control",
+      "Signal conditioning and recovery",
+      "Impedance matching and amplification",
+      "Op-amp and instrumentation amplifiers and feedback",
+      "Filtering and noise reduction",
+      "Shielding and grounding",
+      "Fourier transforms, lock-in detector and box-car integrator",
+      "Modulation techniques",
+      "High-frequency devices, generators and detectors"
+    ]
+  },
+  {
+    "id": "atomic-molecular-physics",
+    "name": "Atomic and Molecular Physics",
+    "part_a": [],
+    "part_b": [
+      "Quantum states of an electron in an atom",
+      "Electron spin",
+      "Spectra of helium and alkali atoms",
+      "Relativistic corrections to hydrogen energy levels",
+      "Hyperfine structure and isotopic shift",
+      "Width of spectral lines",
+      "LS and JJ coupling",
+      "Zeeman, Paschen-Back and Stark effects",
+      "Electron spin resonance",
+      "Nuclear magnetic resonance and chemical shift",
+      "Franck-Condon principle",
+      "Born-Oppenheimer approximation",
+      "Electronic, rotational, vibrational and Raman spectra of diatomic molecules",
+      "Selection rules",
+      "Lasers: spontaneous and stimulated emission",
+      "Einstein A and B coefficients",
+      "Optical pumping, population inversion and rate equations",
+      "Resonator modes and coherence length"
+    ]
+  },
+  {
+    "id": "condensed-matter-physics",
+    "name": "Condensed Matter Physics",
+    "part_a": [],
+    "part_b": [
+      "Bravais lattices",
+      "Reciprocal lattice",
+      "Diffraction and structure factor",
+      "Bonding in solids",
+      "Elastic properties",
+      "Phonons and lattice specific heat",
+      "Free-electron theory and electronic specific heat",
+      "Response and relaxation phenomena",
+      "Drude model of electrical and thermal conductivity",
+      "Hall effect and thermoelectric power",
+      "Electron motion in periodic potentials",
+      "Band theory: metals, insulators and semiconductors",
+      "Type-I and type-II superconductors",
+      "Josephson junctions",
+      "Superfluidity",
+      "Defects and dislocations",
+      "Ordered phases: translational and orientational order",
+      "Liquid-crystalline order",
+      "Quasicrystals"
+    ]
+  },
+  {
+    "id": "nuclear-particle-physics",
+    "name": "Nuclear and Particle Physics",
+    "part_a": [],
+    "part_b": [
+      "Nuclear size, shape, charge distribution, spin and parity",
+      "Binding energy and semi-empirical mass formula",
+      "Liquid-drop model",
+      "Nuclear force and nucleon-nucleon potential",
+      "Charge independence and charge symmetry of nuclear forces",
+      "Deuteron problem",
+      "Nuclear shell structure and single-particle shell model",
+      "Validity and limitations of shell model",
+      "Rotational spectra",
+      "Alpha, beta and gamma decay and selection rules",
+      "Fission and fusion",
+      "Nuclear reactions and reaction mechanisms",
+      "Compound nuclei and direct reactions",
+      "Classification of fundamental forces",
+      "Elementary particles and quantum numbers",
+      "Gell-Mann–Nishijima formula",
+      "Quark model, baryons and mesons",
+      "C, P and T invariance",
+      "Symmetry arguments in particle reactions",
+      "Parity non-conservation in weak interactions",
+      "Relativistic kinematics"
+    ]
+  }
+]
